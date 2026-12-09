@@ -1,0 +1,48 @@
+{
+  "type": "create:mechanical_crafting",
+  "category": "redstone",
+  "pattern": [
+    "VVVVV",
+    "FFFFF",
+    "BPHPB",
+    "TEWET",
+    "GGSGG"
+  ],
+  "key": {
+    "V": {
+      "item": "create:item_vault"
+    },
+    "F": {
+      "item": "create:fluid_tank"
+    },
+    "B": {
+      "item": "create:sturdy_sheet"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "H": {
+      "item": "minecraft:beacon"
+    },
+    "T": {
+      "item": "create:brass_tunnel"
+    },
+    "E": {
+      "item": "create:electron_tube"
+    },
+    "W": {
+      "item": "create:stockpile_switch"
+    },
+    "G": {
+      "item": "minecraft:gold_block"
+    },
+    "S": {
+      "item": "create:shaft"
+    }
+  },
+  "result": {
+    "id": "create_network_logistics:beacon_server"
+  },
+  "accept_mirrored": false,
+  "show_notification": false
+}

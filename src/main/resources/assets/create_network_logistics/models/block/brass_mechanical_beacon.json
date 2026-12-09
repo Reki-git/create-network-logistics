@@ -1,0 +1,6 @@
+{
+  "parent": "create_network_logistics:block/beacon_shell",
+  "textures": {
+    "material": "create:block/brass_block"
+  }
+}

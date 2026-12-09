@@ -1,0 +1,70 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "create_network_logistics:beacon_router"
+  },
+  "loops": 3,
+  "results": [
+    {
+      "id": "create_network_logistics:dimensional_router",
+      "count": 1
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_network_logistics:incomplete_assembly"
+        },
+        {
+          "item": "minecraft:nether_star"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_network_logistics:incomplete_assembly"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_network_logistics:incomplete_assembly"
+        },
+        {
+          "item": "minecraft:ender_eye"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_network_logistics:incomplete_assembly"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_network_logistics:incomplete_assembly"
+        },
+        {
+          "item": "minecraft:netherite_block"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_network_logistics:incomplete_assembly"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "create_network_logistics:incomplete_assembly",
+    "components": {
+      "minecraft:custom_model_data": 10,
+      "minecraft:item_name": "{\"translate\": \"item.create_network_logistics.incomplete_dimensional_router\"}"
+    }
+  }
+}

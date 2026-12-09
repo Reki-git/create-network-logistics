@@ -1,0 +1,36 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "category": "redstone",
+  "pattern": [
+    "GGGGG",
+    "GNNNG",
+    "GNBNG",
+    "GNDNG",
+    "CCSCC"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "N": {
+      "item": "minecraft:netherite_block"
+    },
+    "B": {
+      "item": "minecraft:beacon"
+    },
+    "D": {
+      "item": "create_network_logistics:diamond_mechanical_beacon"
+    },
+    "C": {
+      "item": "minecraft:crying_obsidian"
+    },
+    "S": {
+      "item": "create:shaft"
+    }
+  },
+  "result": {
+    "id": "create_network_logistics:netherite_mechanical_beacon"
+  },
+  "show_notification": false
+}

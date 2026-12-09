@@ -1,0 +1,6 @@
+{
+  "parent": "create_network_logistics:block/dimensional_router",
+  "textures": {
+    "panel": "create_network_logistics:block/router/dimensional_panel_on"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "create_network_logistics:portable_network_terminal"
+    },
+    "title": {
+      "translate": "advancement.create_network_logistics.portable_access"
+    },
+    "description": {
+      "translate": "advancement.create_network_logistics.portable_access.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "create_network_logistics:handshake",
+  "criteria": {
+    "network_event": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

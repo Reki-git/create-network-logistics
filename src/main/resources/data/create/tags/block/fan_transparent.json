@@ -1,0 +1,6 @@
+{
+  "replace": false,
+  "values": [
+    "create_network_logistics:server_storage_bus"
+  ]
+}

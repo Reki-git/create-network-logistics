@@ -1,0 +1,6 @@
+{
+  "parent": "create_network_logistics:block/potato_server",
+  "textures": {
+    "panel": "create_network_logistics:block/server/potato_panel_on"
+  }
+}

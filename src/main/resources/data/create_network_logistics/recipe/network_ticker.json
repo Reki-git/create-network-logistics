@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    " T ",
+    "EAE",
+    " L "
+  ],
+  "key": {
+    "T": {
+      "item": "create:transmitter"
+    },
+    "E": {
+      "item": "create:electron_tube"
+    },
+    "A": {
+      "item": "create_network_logistics:server_access_interface"
+    },
+    "L": {
+      "item": "create:stock_link"
+    }
+  },
+  "result": {
+    "id": "create_network_logistics:network_ticker"
+  }
+}

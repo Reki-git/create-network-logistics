@@ -1,0 +1,6 @@
+{
+  "parent": "create_network_logistics:block/andesite_server",
+  "textures": {
+    "panel": "create_network_logistics:block/server/andesite_panel_on"
+  }
+}

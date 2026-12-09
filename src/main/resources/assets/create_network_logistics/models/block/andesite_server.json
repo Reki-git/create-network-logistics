@@ -1,0 +1,9 @@
+{
+  "parent": "create_network_logistics:block/server_chassis",
+  "textures": {
+    "panel": "create_network_logistics:block/server/andesite_panel",
+    "casing": "create:block/andesite_casing",
+    "port": "create_network_logistics:block/server/andesite_port",
+    "lid": "create:block/andesite_casing"
+  }
+}

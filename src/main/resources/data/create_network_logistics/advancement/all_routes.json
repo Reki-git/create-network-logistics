@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "id": "create_network_logistics:dimensional_router"
+    },
+    "title": {
+      "translate": "advancement.create_network_logistics.all_routes"
+    },
+    "description": {
+      "translate": "advancement.create_network_logistics.all_routes.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "create_network_logistics:citywide_sharing",
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "create_network_logistics:dimensional_router"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "parent": "create_network_logistics:block/server_chassis",
+  "textures": {
+    "panel": "create_network_logistics:block/server/brass_panel",
+    "casing": "create:block/brass_casing",
+    "port": "create_network_logistics:block/server/brass_port",
+    "lid": "create:block/brass_casing",
+    "bearing": "create:block/brass_gearbox"
+  }
+}

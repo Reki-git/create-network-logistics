@@ -1,0 +1,8 @@
+{
+  "parent": "create_network_logistics:block/unfinished_router_body",
+  "textures": {
+    "deck": "create_network_logistics:block/router/beacon_deck",
+    "housing": "create_network_logistics:block/router/beacon_housing",
+    "panel": "create_network_logistics:block/router/beacon_panel"
+  }
+}

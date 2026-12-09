@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "create_network_logistics:copper_mechanical_beacon"
+    },
+    "title": {
+      "translate": "advancement.create_network_logistics.high_speed_communication"
+    },
+    "description": {
+      "translate": "advancement.create_network_logistics.high_speed_communication.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "create_network_logistics:better_base_station",
+  "criteria": {
+    "network_event": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

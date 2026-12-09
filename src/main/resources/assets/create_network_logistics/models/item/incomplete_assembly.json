@@ -1,0 +1,59 @@
+{
+  "parent": "create:item/incomplete_precision_mechanism",
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "create_network_logistics:item/incomplete_brass_router"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "create_network_logistics:item/incomplete_beacon_router"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4
+      },
+      "model": "create_network_logistics:item/incomplete_server_storage_bus"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 5
+      },
+      "model": "create_network_logistics:item/incomplete_crafting_network_terminal"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 6
+      },
+      "model": "create_network_logistics:item/incomplete_portable_crafting_network_terminal"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7
+      },
+      "model": "create_network_logistics:item/incomplete_transmitter"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 8
+      },
+      "model": "create_network_logistics:item/incomplete_nether_star"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 10
+      },
+      "model": "create_network_logistics:item/incomplete_dimensional_router"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 11
+      },
+      "model": "create_network_logistics:item/incomplete_overlimit_storage_drive"
+    }
+  ]
+}

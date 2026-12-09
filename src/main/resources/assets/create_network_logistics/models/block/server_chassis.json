@@ -1,0 +1,23 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "#casing",
+    "bearing": "create:block/gearbox"
+  },
+  "elements": [
+    {"name": "lid", "from": [0, 14, 0], "to": [16, 16, 16], "faces": {"west": {"texture": "#casing", "cullface": "west"}, "east": {"texture": "#casing", "cullface": "east"}, "down": {"texture": "#port", "uv": [2, 0, 14, 2]}, "up": {"texture": "#lid", "cullface": "up"}, "north": {"texture": "#casing", "cullface": "north"}, "south": {"texture": "#casing", "cullface": "south"}}},
+    {"name": "corner", "from": [0, 2, 0], "to": [2, 14, 2], "faces": {"west": {"texture": "#casing", "cullface": "west"}, "east": {"texture": "#port", "uv": [2, 0, 14, 2]}, "north": {"texture": "#casing", "cullface": "north"}, "south": {"texture": "#port", "uv": [2, 0, 14, 2]}}},
+    {"name": "corner", "from": [14, 2, 0], "to": [16, 14, 2], "faces": {"west": {"texture": "#port", "uv": [2, 0, 14, 2]}, "east": {"texture": "#casing", "cullface": "east"}, "north": {"texture": "#casing", "cullface": "north"}, "south": {"texture": "#port", "uv": [2, 0, 14, 2]}}},
+    {"name": "Case", "from": [0, 2, 2], "to": [16, 14, 16], "faces": {"north": {"texture": "#panel"}, "down": {"texture": "#bearing"}, "east": {"texture": "#casing", "cullface": "east"}, "south": {"texture": "#casing", "cullface": "south"}, "west": {"texture": "#casing", "cullface": "west"}}},
+    {"name": "register", "from": [2, 10, 1], "to": [14, 14, 2], "faces": {"down": {"texture": "#port", "uv": [2, 12, 14, 14]}, "north": {"texture": "#panel"}}},
+    {"name": "drawer", "from": [3, 3, 1], "to": [13, 9, 2], "faces": {"west": {"texture": "#port", "uv": [2, 0, 14, 2]}, "east": {"texture": "#port", "uv": [2, 0, 14, 2]}, "down": {"texture": "#port", "uv": [4, 14, 10, 16]}, "up": {"texture": "#port", "uv": [2, 0, 14, 2]}, "north": {"texture": "#panel"}}},
+    {"name": "base", "from": [0, 0, 0], "to": [4, 2, 16], "faces": {"west": {"texture": "#casing", "cullface": "west"}, "down": {"texture": "#casing", "cullface": "down"}, "up": {"texture": "#port", "uv": [2, 0, 14, 2]}, "north": {"texture": "#casing", "cullface": "north"}, "south": {"texture": "#casing", "cullface": "south"}}},
+    {"name": "base", "from": [12, 0, 0], "to": [16, 2, 16], "faces": {"east": {"texture": "#casing", "cullface": "east"}, "down": {"texture": "#casing", "cullface": "down"}, "up": {"texture": "#port", "uv": [2, 0, 14, 2]}, "north": {"texture": "#casing", "cullface": "north"}, "south": {"texture": "#casing", "cullface": "south"}}},
+    {"name": "base", "from": [4, 0, 0], "to": [12, 2, 4], "faces": {"down": {"texture": "#casing", "cullface": "down"}, "up": {"texture": "#port", "uv": [2, 0, 14, 2]}, "north": {"texture": "#casing", "cullface": "north"}}},
+    {"name": "base", "from": [4, 0, 12], "to": [12, 2, 16], "faces": {"down": {"texture": "#casing", "cullface": "down"}, "up": {"texture": "#port", "uv": [2, 0, 14, 2]}, "south": {"texture": "#casing", "cullface": "south"}}},
+    {"name": "bearing", "from": [4, 0, 4], "to": [5, 2, 12], "faces": {"east": {"texture": "#port", "uv": [4, 14, 10, 16]}, "down": {"texture": "#bearing", "cullface": "down"}}},
+    {"name": "bearing", "from": [11, 0, 4], "to": [12, 2, 12], "faces": {"west": {"texture": "#port", "uv": [4, 14, 10, 16]}, "down": {"texture": "#bearing", "cullface": "down"}}},
+    {"name": "bearing", "from": [5, 0, 4], "to": [11, 2, 5], "faces": {"down": {"texture": "#bearing", "cullface": "down"}, "south": {"texture": "#port", "uv": [4, 14, 10, 16]}}},
+    {"name": "bearing", "from": [5, 0, 11], "to": [11, 2, 12], "faces": {"down": {"texture": "#bearing", "cullface": "down"}, "north": {"texture": "#port", "uv": [4, 14, 10, 16]}}}
+  ]
+}

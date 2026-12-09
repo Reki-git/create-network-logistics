@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": {"model": "create_network_logistics:block/netherite_mechanical_beacon"},
+    "facing=east": {"model": "create_network_logistics:block/netherite_mechanical_beacon", "y": 90},
+    "facing=south": {"model": "create_network_logistics:block/netherite_mechanical_beacon", "y": 180},
+    "facing=west": {"model": "create_network_logistics:block/netherite_mechanical_beacon", "y": 270}
+  }
+}

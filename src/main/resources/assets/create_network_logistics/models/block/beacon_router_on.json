@@ -1,0 +1,6 @@
+{
+  "parent": "create_network_logistics:block/beacon_router",
+  "textures": {
+    "panel": "create_network_logistics:block/router/beacon_panel_on"
+  }
+}

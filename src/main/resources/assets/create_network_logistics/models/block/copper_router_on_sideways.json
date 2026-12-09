@@ -1,0 +1,4 @@
+{
+  "parent": "create_network_logistics:block/copper_router_on",
+  "transform": { "origin": "center", "rotation": { "z": 90 } }
+}

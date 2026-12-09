@@ -1,0 +1,145 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "create:sturdy_sheet"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "id": "minecraft:nether_star",
+      "chance": 3
+    },
+    {
+      "id": "minecraft:netherrack",
+      "chance": 99
+    },
+    {
+      "id": "minecraft:glowstone",
+      "chance": 99
+    },
+    {
+      "id": "minecraft:blackstone",
+      "chance": 99
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "create_network_logistics:incomplete_assembly"
+        },
+        {
+          "type": "neoforge:single",
+          "amount": 1000,
+          "fluid": "minecraft:lava"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_network_logistics:incomplete_assembly"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_network_logistics:incomplete_assembly"
+        },
+        {
+          "item": "create:cinder_flour"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_network_logistics:incomplete_assembly"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_network_logistics:incomplete_assembly"
+        },
+        {
+          "item": "minecraft:basalt"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_network_logistics:incomplete_assembly"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_network_logistics:incomplete_assembly"
+        },
+        {
+          "item": "minecraft:soul_sand"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_network_logistics:incomplete_assembly"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_network_logistics:incomplete_assembly"
+        },
+        {
+          "item": "minecraft:crimson_fungus"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_network_logistics:incomplete_assembly"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_network_logistics:incomplete_assembly"
+        },
+        {
+          "item": "minecraft:warped_fungus"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_network_logistics:incomplete_assembly"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "create_network_logistics:incomplete_assembly"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_network_logistics:incomplete_assembly"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "create_network_logistics:incomplete_assembly",
+    "components": {
+      "minecraft:custom_model_data": 9,
+      "minecraft:item_name": "{\"translate\":\"item.create_network_logistics.incomplete_nether_star\"}"
+    }
+  }
+}

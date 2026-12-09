@@ -1,0 +1,44 @@
+{
+  "type": "create:mechanical_crafting",
+  "category": "redstone",
+  "pattern": [
+    "VVVVV",
+    "BPLPB",
+    "TEDET",
+    "CCSCC"
+  ],
+  "key": {
+    "V": {
+      "item": "create:item_vault"
+    },
+    "B": {
+      "item": "create:brass_sheet"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "L": {
+      "item": "create:display_link"
+    },
+    "T": {
+      "item": "create:brass_tunnel"
+    },
+    "E": {
+      "item": "create:electron_tube"
+    },
+    "D": {
+      "item": "create:display_board"
+    },
+    "C": {
+      "item": "create:brass_casing"
+    },
+    "S": {
+      "item": "create:shaft"
+    }
+  },
+  "result": {
+    "id": "create_network_logistics:brass_server"
+  },
+  "accept_mirrored": false,
+  "show_notification": false
+}

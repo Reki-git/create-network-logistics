@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "CTC",
+    "PDP",
+    "CSC"
+  ],
+  "key": {
+    "C": {
+      "item": "create:andesite_casing"
+    },
+    "T": {
+      "item": "create:transmitter"
+    },
+    "P": {
+      "item": "create:iron_sheet"
+    },
+    "D": {
+      "item": "create:display_board"
+    },
+    "S": {
+      "item": "create:shaft"
+    }
+  },
+  "result": {
+    "id": "create_network_logistics:andesite_router"
+  }
+}

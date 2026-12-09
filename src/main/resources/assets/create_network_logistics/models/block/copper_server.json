@@ -1,0 +1,9 @@
+{
+  "parent": "create_network_logistics:block/server_chassis",
+  "textures": {
+    "panel": "create_network_logistics:block/server/copper_panel",
+    "casing": "create:block/copper_casing",
+    "port": "create_network_logistics:block/server/copper_port",
+    "lid": "create:block/copper_casing"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "create_network_logistics:block/overlimit_storage_drive",
+  "textures": {
+    "lamp": "create_network_logistics:block/server/beacon_panel_on"
+  }
+}

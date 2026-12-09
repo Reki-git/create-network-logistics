@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "TP ",
+    "MG ",
+    "ES "
+  ],
+  "key": {
+    "T": {
+      "item": "create:transmitter"
+    },
+    "P": {
+      "item": "create:sturdy_sheet"
+    },
+    "M": {
+      "item": "create:precision_mechanism"
+    },
+    "G": {
+      "item": "minecraft:glass_pane"
+    },
+    "E": {
+      "item": "create:electron_tube"
+    },
+    "S": {
+      "item": "create:golden_sheet"
+    }
+  },
+  "result": {
+    "id": "create_network_logistics:portable_network_terminal"
+  }
+}

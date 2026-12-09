@@ -1,0 +1,24 @@
+{
+  "replace": false,
+  "values": [
+    "create_network_logistics:andesite_server",
+    "create_network_logistics:copper_server",
+    "create_network_logistics:brass_server",
+    "create_network_logistics:beacon_server",
+    "create_network_logistics:server_storage_bus",
+    "create_network_logistics:server_access_interface",
+    "create_network_logistics:andesite_router",
+    "create_network_logistics:copper_router",
+    "create_network_logistics:brass_router",
+    "create_network_logistics:beacon_router",
+    "create_network_logistics:andesite_mechanical_beacon",
+    "create_network_logistics:copper_mechanical_beacon",
+    "create_network_logistics:brass_mechanical_beacon",
+    "create_network_logistics:creative_beacon",
+    "create_network_logistics:network_terminal",
+    "create_network_logistics:iron_mechanical_beacon",
+    "create_network_logistics:gold_mechanical_beacon",
+    "create_network_logistics:crafting_network_terminal",
+    "create_network_logistics:network_ticker"
+  ]
+}

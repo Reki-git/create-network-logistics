@@ -1,0 +1,85 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "create_network_logistics:brass_router"
+  },
+  "loops": 4,
+  "results": [
+    {
+      "id": "create_network_logistics:beacon_router"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_network_logistics:incomplete_assembly"
+        },
+        {
+          "item": "create:sturdy_sheet"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_network_logistics:incomplete_assembly"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_network_logistics:incomplete_assembly"
+        },
+        {
+          "item": "minecraft:diamond"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_network_logistics:incomplete_assembly"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_network_logistics:incomplete_assembly"
+        },
+        {
+          "item": "create:encased_fan"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_network_logistics:incomplete_assembly"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_network_logistics:incomplete_assembly"
+        },
+        {
+          "item": "create:precision_mechanism"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_network_logistics:incomplete_assembly"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "create_network_logistics:incomplete_assembly",
+    "components": {
+      "minecraft:custom_model_data": 2,
+      "minecraft:item_name": "{\"translate\":\"item.create_network_logistics.incomplete_beacon_router\"}"
+    }
+  }
+}

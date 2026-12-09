@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "create_network_logistics:netherite_mechanical_beacon"
+    },
+    "title": {
+      "translate": "advancement.create_network_logistics.radiation",
+      "color": "light_purple"
+    },
+    "description": {
+      "translate": "advancement.create_network_logistics.radiation.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "create_network_logistics:better_base_station",
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "create_network_logistics:netherite_mechanical_beacon"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

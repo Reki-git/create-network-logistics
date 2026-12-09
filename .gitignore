@@ -1,0 +1,8 @@
+/.gradle/
+/build/
+/run/
+/logs/
+/work_logs/
+/没写完的提示词d.md
+/.idea/
+*.iml

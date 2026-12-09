@@ -1,0 +1,83 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "create_network_logistics:beacon_server"
+  },
+  "loops": 32,
+  "results": [
+    {
+      "id": "create_network_logistics:overlimit_storage_drive",
+      "count": 1
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_network_logistics:incomplete_assembly"
+        },
+        {
+          "item": "create:item_vault"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_network_logistics:incomplete_assembly"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_network_logistics:incomplete_assembly"
+        },
+        {
+          "item": "create:fluid_tank"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_network_logistics:incomplete_assembly"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_network_logistics:incomplete_assembly"
+        },
+        {
+          "item": "create:sturdy_sheet"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_network_logistics:incomplete_assembly"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "create_network_logistics:incomplete_assembly"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_network_logistics:incomplete_assembly"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "create_network_logistics:incomplete_assembly",
+    "components": {
+      "minecraft:custom_model_data": 11,
+      "minecraft:item_name": "{\"translate\": \"item.create_network_logistics.incomplete_overlimit_storage_drive\"}"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "create_network_logistics:block/beacon_closed",
+  "textures": {
+    "material": "minecraft:block/gold_block"
+  }
+}

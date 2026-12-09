@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "id": "create_network_logistics:beacon_router"
+    },
+    "title": {
+      "translate": "advancement.create_network_logistics.citywide_sharing"
+    },
+    "description": {
+      "translate": "advancement.create_network_logistics.citywide_sharing.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "create_network_logistics:root",
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "create_network_logistics:beacon_router"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

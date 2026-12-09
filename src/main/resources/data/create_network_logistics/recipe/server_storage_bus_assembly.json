@@ -1,0 +1,67 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "create:brass_sheet"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "id": "create_network_logistics:server_storage_bus",
+      "count": 8
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_network_logistics:incomplete_assembly"
+        },
+        {
+          "item": "minecraft:redstone"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_network_logistics:incomplete_assembly"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_network_logistics:incomplete_assembly"
+        },
+        {
+          "item": "create:andesite_alloy"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_network_logistics:incomplete_assembly"
+        }
+      ]
+    },
+    {
+      "type": "create:cutting",
+      "ingredients": [
+        {
+          "item": "create_network_logistics:incomplete_assembly"
+        }
+      ],
+      "results": [
+        {
+          "id": "create_network_logistics:incomplete_assembly"
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "create_network_logistics:incomplete_assembly",
+    "components": {
+      "minecraft:custom_model_data": 4,
+      "minecraft:item_name": "{\"translate\":\"item.create_network_logistics.incomplete_server_storage_bus\"}"
+    }
+  }
+}

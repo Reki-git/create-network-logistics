@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "container_connected=false,facing=north,server_connected=false": {"model": "create_network_logistics:block/server_access_interface"},
+    "container_connected=false,facing=east,server_connected=false": {"model": "create_network_logistics:block/server_access_interface", "y": 90},
+    "container_connected=false,facing=south,server_connected=false": {"model": "create_network_logistics:block/server_access_interface", "y": 180},
+    "container_connected=false,facing=west,server_connected=false": {"model": "create_network_logistics:block/server_access_interface", "y": 270},
+    "container_connected=false,facing=up,server_connected=false": {"model": "create_network_logistics:block/server_access_interface", "x": 270},
+    "container_connected=false,facing=down,server_connected=false": {"model": "create_network_logistics:block/server_access_interface", "x": 90},
+    "container_connected=false,facing=north,server_connected=true": {"model": "create_network_logistics:block/server_access_interface_server"},
+    "container_connected=false,facing=east,server_connected=true": {"model": "create_network_logistics:block/server_access_interface_server", "y": 90},
+    "container_connected=false,facing=south,server_connected=true": {"model": "create_network_logistics:block/server_access_interface_server", "y": 180},
+    "container_connected=false,facing=west,server_connected=true": {"model": "create_network_logistics:block/server_access_interface_server", "y": 270},
+    "container_connected=false,facing=up,server_connected=true": {"model": "create_network_logistics:block/server_access_interface_server", "x": 270},
+    "container_connected=false,facing=down,server_connected=true": {"model": "create_network_logistics:block/server_access_interface_server", "x": 90},
+    "container_connected=true,facing=north,server_connected=false": {"model": "create_network_logistics:block/server_access_interface_container"},
+    "container_connected=true,facing=east,server_connected=false": {"model": "create_network_logistics:block/server_access_interface_container", "y": 90},
+    "container_connected=true,facing=south,server_connected=false": {"model": "create_network_logistics:block/server_access_interface_container", "y": 180},
+    "container_connected=true,facing=west,server_connected=false": {"model": "create_network_logistics:block/server_access_interface_container", "y": 270},
+    "container_connected=true,facing=up,server_connected=false": {"model": "create_network_logistics:block/server_access_interface_container", "x": 270},
+    "container_connected=true,facing=down,server_connected=false": {"model": "create_network_logistics:block/server_access_interface_container", "x": 90},
+    "container_connected=true,facing=north,server_connected=true": {"model": "create_network_logistics:block/server_access_interface_both"},
+    "container_connected=true,facing=east,server_connected=true": {"model": "create_network_logistics:block/server_access_interface_both", "y": 90},
+    "container_connected=true,facing=south,server_connected=true": {"model": "create_network_logistics:block/server_access_interface_both", "y": 180},
+    "container_connected=true,facing=west,server_connected=true": {"model": "create_network_logistics:block/server_access_interface_both", "y": 270},
+    "container_connected=true,facing=up,server_connected=true": {"model": "create_network_logistics:block/server_access_interface_both", "x": 270},
+    "container_connected=true,facing=down,server_connected=true": {"model": "create_network_logistics:block/server_access_interface_both", "x": 90}
+  }
+}

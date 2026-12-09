@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "id": "create_network_logistics:beacon_server"
+    },
+    "title": {
+      "translate": "advancement.create_network_logistics.intelligent_age"
+    },
+    "description": {
+      "translate": "advancement.create_network_logistics.intelligent_age.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "create_network_logistics:better_server",
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "create_network_logistics:beacon_server"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

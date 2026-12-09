@@ -1,0 +1,104 @@
+{
+  "variants": {
+    "ceiling=false,connected=false,facing=north": {
+      "model": "create_network_logistics:block/overlimit_storage_drive"
+    },
+    "ceiling=false,connected=true,facing=north": {
+      "model": "create_network_logistics:block/overlimit_storage_drive_on"
+    },
+    "ceiling=true,connected=false,facing=north": {
+      "model": "create_network_logistics:block/overlimit_storage_drive",
+      "x": 180,
+      "y": 180
+    },
+    "ceiling=true,connected=true,facing=north": {
+      "model": "create_network_logistics:block/overlimit_storage_drive_on",
+      "x": 180,
+      "y": 180
+    },
+    "ceiling=false,connected=false,facing=east": {
+      "model": "create_network_logistics:block/overlimit_storage_drive",
+      "y": 90
+    },
+    "ceiling=false,connected=true,facing=east": {
+      "model": "create_network_logistics:block/overlimit_storage_drive_on",
+      "y": 90
+    },
+    "ceiling=true,connected=false,facing=east": {
+      "model": "create_network_logistics:block/overlimit_storage_drive",
+      "x": 180,
+      "y": 270
+    },
+    "ceiling=true,connected=true,facing=east": {
+      "model": "create_network_logistics:block/overlimit_storage_drive_on",
+      "x": 180,
+      "y": 270
+    },
+    "ceiling=false,connected=false,facing=south": {
+      "model": "create_network_logistics:block/overlimit_storage_drive",
+      "y": 180
+    },
+    "ceiling=false,connected=true,facing=south": {
+      "model": "create_network_logistics:block/overlimit_storage_drive_on",
+      "y": 180
+    },
+    "ceiling=true,connected=false,facing=south": {
+      "model": "create_network_logistics:block/overlimit_storage_drive",
+      "x": 180
+    },
+    "ceiling=true,connected=true,facing=south": {
+      "model": "create_network_logistics:block/overlimit_storage_drive_on",
+      "x": 180
+    },
+    "ceiling=false,connected=false,facing=west": {
+      "model": "create_network_logistics:block/overlimit_storage_drive",
+      "y": 270
+    },
+    "ceiling=false,connected=true,facing=west": {
+      "model": "create_network_logistics:block/overlimit_storage_drive_on",
+      "y": 270
+    },
+    "ceiling=true,connected=false,facing=west": {
+      "model": "create_network_logistics:block/overlimit_storage_drive",
+      "x": 180,
+      "y": 90
+    },
+    "ceiling=true,connected=true,facing=west": {
+      "model": "create_network_logistics:block/overlimit_storage_drive_on",
+      "x": 180,
+      "y": 90
+    },
+    "ceiling=false,connected=false,facing=up": {
+      "model": "create_network_logistics:block/overlimit_storage_drive"
+    },
+    "ceiling=false,connected=false,facing=down": {
+      "model": "create_network_logistics:block/overlimit_storage_drive"
+    },
+    "ceiling=false,connected=true,facing=up": {
+      "model": "create_network_logistics:block/overlimit_storage_drive_on"
+    },
+    "ceiling=false,connected=true,facing=down": {
+      "model": "create_network_logistics:block/overlimit_storage_drive_on"
+    },
+    "ceiling=true,connected=false,facing=up": {
+      "model": "create_network_logistics:block/overlimit_storage_drive",
+      "x": 180,
+      "y": 180
+    },
+    "ceiling=true,connected=false,facing=down": {
+      "model": "create_network_logistics:block/overlimit_storage_drive",
+      "x": 180,
+      "y": 180
+    },
+    "ceiling=true,connected=true,facing=up": {
+      "model": "create_network_logistics:block/overlimit_storage_drive_on",
+      "x": 180,
+      "y": 180
+    },
+    "ceiling=true,connected=true,facing=down": {
+      "model": "create_network_logistics:block/overlimit_storage_drive_on",
+      "x": 180,
+      "y": 180
+    }
+  }
+}

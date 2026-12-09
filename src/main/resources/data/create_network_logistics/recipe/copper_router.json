@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "CTC",
+    "PRP",
+    "CSC"
+  ],
+  "key": {
+    "C": {
+      "item": "create:copper_casing"
+    },
+    "T": {
+      "item": "create:transmitter"
+    },
+    "P": {
+      "item": "create:copper_sheet"
+    },
+    "R": {
+      "item": "create_network_logistics:andesite_router"
+    },
+    "S": {
+      "item": "create:shaft"
+    }
+  },
+  "result": {
+    "id": "create_network_logistics:copper_router"
+  }
+}

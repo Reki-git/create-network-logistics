@@ -1,0 +1,7 @@
+{
+  "parent": "create_network_logistics:block/beacon_shell",
+  "textures": {
+    "material": "minecraft:block/diamond_block",
+    "base": "minecraft:block/crying_obsidian"
+  }
+}

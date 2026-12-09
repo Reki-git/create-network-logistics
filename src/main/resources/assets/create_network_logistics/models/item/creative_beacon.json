@@ -1,0 +1,8 @@
+{
+  "parent": "create_network_logistics:block/beacon_closed",
+  "textures": {
+    "material": "create:block/creative_casing",
+    "base": "minecraft:block/obsidian",
+    "glass": "create_network_logistics:block/beacon/creative_glass"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "create_network_logistics:block/server_chassis",
+  "textures": {
+    "panel": "create_network_logistics:block/server/potato_panel",
+    "casing": "create_network_logistics:block/server/potato_casing",
+    "port": "create_network_logistics:block/server/potato_port",
+    "lid": "create_network_logistics:block/server/potato_lid"
+  }
+}

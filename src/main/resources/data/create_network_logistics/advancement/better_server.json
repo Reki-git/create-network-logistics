@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "id": "create_network_logistics:andesite_server"
+    },
+    "title": {
+      "translate": "advancement.create_network_logistics.better_server"
+    },
+    "description": {
+      "translate": "advancement.create_network_logistics.better_server.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "create_network_logistics:root",
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "create_network_logistics:andesite_server",
+              "create_network_logistics:copper_server",
+              "create_network_logistics:brass_server",
+              "create_network_logistics:beacon_server"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

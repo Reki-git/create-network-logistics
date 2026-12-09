@@ -1,0 +1,4 @@
+{
+  "parent": "create_network_logistics:block/andesite_router_on",
+  "transform": { "origin": "center", "rotation": { "z": 90 } }
+}

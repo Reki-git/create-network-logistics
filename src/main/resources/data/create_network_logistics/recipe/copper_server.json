@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "FTF",
+    "PDP",
+    "CSC"
+  ],
+  "key": {
+    "F": {
+      "item": "create:fluid_tank"
+    },
+    "T": {
+      "item": "create:transmitter"
+    },
+    "P": {
+      "item": "create:spout"
+    },
+    "D": {
+      "item": "create:display_board"
+    },
+    "C": {
+      "item": "create:copper_casing"
+    },
+    "S": {
+      "item": "create:shaft"
+    }
+  },
+  "result": {
+    "id": "create_network_logistics:copper_server"
+  }
+}

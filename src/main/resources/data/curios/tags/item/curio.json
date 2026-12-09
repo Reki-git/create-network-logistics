@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "create_network_logistics:portable_network_terminal",
+    "create_network_logistics:portable_crafting_network_terminal"
+  ]
+}

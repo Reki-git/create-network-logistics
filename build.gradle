@@ -1,0 +1,123 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+
+def compatibility = new Properties()
+file(providers.gradleProperty('shared_environment_file').get()).withInputStream {
+    compatibility.load(it)
+}
+
+def modId = 'create_network_logistics'
+def minimumNeoForge = '21.1.233'
+def curiosVersion = '9.5.1+1.21.1'
+group = 'dev.createnetworklogistics'
+version = '0.1.0-dev'
+
+base {
+    archivesName = modId
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(compatibility.java_version as int)
+sourceSets {
+    gametest {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.output + sourceSets.main.runtimeClasspath
+    }
+}
+
+repositories {
+    maven { url = 'https://maven.createmod.net' }
+    maven {
+        url = 'https://maven.theillusivec4.top/'
+        content { includeGroup 'top.theillusivec4.curios' }
+    }
+    maven { url = 'https://maven.ithundxr.dev/snapshots' }
+    maven {
+        url = 'https://www.cursemaven.com'
+        content { includeGroup 'curse.maven' }
+    }
+}
+
+neoForge {
+    version = providers.gradleProperty('neo_version').getOrElse(minimumNeoForge)
+
+    parchment {
+        minecraftVersion = compatibility.parchment_minecraft_version
+        mappingsVersion = compatibility.parchment_mappings_version
+    }
+
+    runs {
+        client {
+            client()
+        }
+        server {
+            server()
+            programArgument '--nogui'
+        }
+        gameTestServer {
+            type = 'gameTestServer'
+            def suite = providers.gradleProperty('enable_compatibility_suite').get().toBoolean() ? 'compatibility' : 'base'
+            gameDirectory = layout.buildDirectory.dir("gametest/${suite}").get().asFile
+            systemProperty 'neoforge.enabledGameTestNamespaces', modId
+        }
+    }
+
+    mods {
+        "${modId}" {
+            sourceSet sourceSets.main
+            if (providers.gradleProperty('enable_gametests').getOrElse('false').toBoolean()) {
+                sourceSet sourceSets.gametest
+            }
+        }
+    }
+}
+
+configurations {
+    runtimeClasspath.extendsFrom localRuntime
+}
+
+dependencies {
+    implementation("com.simibubi.create:create-${compatibility.minecraft_version}:${compatibility.create_version}:slim") {
+        transitive = false
+    }
+    implementation "net.createmod.ponder:ponder-neoforge:${compatibility.ponder_version}+mc${compatibility.minecraft_version}"
+    def flywheel = "dev.engine-room.flywheel:flywheel-neoforge-${compatibility.minecraft_version}:${compatibility.flywheel_version}"
+    compileOnly flywheel
+    localRuntime flywheel
+    implementation "com.tterrag.registrate:Registrate:${compatibility.registrate_version}"
+    compileOnly("top.theillusivec4.curios:curios-neoforge:${curiosVersion}:api") { transitive = false }
+    compileOnly 'curse.maven:jei-238222:5800069'
+    if (providers.gradleProperty('enable_jei').getOrElse('false').toBoolean()) {
+        localRuntime 'curse.maven:jei-238222:5800069'
+    }
+
+    if (providers.gradleProperty('enable_compatibility_suite').get().toBoolean()) {
+        localRuntime("top.theillusivec4.curios:curios-neoforge:${curiosVersion}") { transitive = false }
+        localRuntime("curse.maven:sable-${compatibility.sable_curse_project}:${compatibility.sable_curse_file}")
+        localRuntime("curse.maven:create-aeronautics-${compatibility.aeronautics_curse_project}:${compatibility.aeronautics_curse_file}")
+        localRuntime("curse.maven:create-connected-${compatibility.connected_curse_project}:${compatibility.connected_curse_file}")
+        localRuntime("curse.maven:create-dragons-plus-${compatibility.dragons_plus_curse_project}:${compatibility.dragons_plus_curse_file}")
+        localRuntime("curse.maven:createaddition-${compatibility.createaddition_curse_project}:${compatibility.createaddition_curse_file}")
+    }
+}
+
+tasks.named('processResources', ProcessResources) {
+    def metadata = [
+            mod_id                 : modId,
+            mod_version            : project.version,
+            loader_version_range   : compatibility.loader_version_range,
+            minecraft_version_range: compatibility.minecraft_version_range,
+            neo_version_range      : "[${minimumNeoForge},)",
+            create_version_range   : compatibility.create_version_range,
+    ]
+    inputs.properties metadata
+    filesMatching('META-INF/neoforge.mods.toml') {
+        expand metadata
+    }
+    filteringCharset = 'UTF-8'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

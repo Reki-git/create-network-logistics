@@ -1,0 +1,63 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "create_network_logistics:block/storage/bus_hub",
+    "rail": "create_network_logistics:block/storage/bus_rail"
+  },
+  "elements": [
+    {
+      "from": [
+        4,
+        4,
+        4
+      ],
+      "to": [
+        12,
+        12,
+        12
+      ],
+      "faces": {
+        "down": {
+          "texture": "#rail",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "rotation": 90
+        },
+        "up": {
+          "texture": "#rail",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "rotation": 90
+        },
+        "north": {
+          "texture": "#rail",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "rotation": 90
+        },
+        "south": {
+          "texture": "#rail",
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "rotation": 90
+        }
+      }
+    }
+  ]
+}

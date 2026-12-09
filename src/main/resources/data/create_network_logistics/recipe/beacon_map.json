@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " T ",
+    "BPB",
+    " C "
+  ],
+  "key": {
+    "T": { "item": "create:transmitter" },
+    "B": { "item": "create:brass_sheet" },
+    "P": { "item": "minecraft:paper" },
+    "C": { "item": "minecraft:compass" }
+  },
+  "result": { "id": "create_network_logistics:beacon_map" }
+}

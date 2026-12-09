@@ -1,0 +1,80 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "create:block/brass_casing",
+    "ticker_input": "create_network_logistics:block/workstation/ticker_input",
+    "switch_arrows": "create_network_logistics:block/workstation/switch_arrows",
+    "ticker_side": "create_network_logistics:block/workstation/ticker_side"
+  },
+  "elements": [
+    {
+      "name": "Brass slab",
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        8,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#ticker_side",
+          "uv": [
+            0,
+            0,
+            16.0,
+            8.0
+          ]
+        },
+        "south": {
+          "texture": "#ticker_side",
+          "uv": [
+            0,
+            0,
+            16.0,
+            8.0
+          ]
+        },
+        "west": {
+          "texture": "#ticker_side",
+          "uv": [
+            0,
+            0,
+            16.0,
+            8.0
+          ]
+        },
+        "east": {
+          "texture": "#ticker_side",
+          "uv": [
+            0,
+            0,
+            16.0,
+            8.0
+          ]
+        },
+        "up": {
+          "texture": "#switch_arrows",
+          "uv": [
+            0,
+            0,
+            16.0,
+            16.0
+          ]
+        },
+        "down": {
+          "texture": "#ticker_input",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

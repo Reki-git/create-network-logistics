@@ -1,0 +1,36 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "category": "redstone",
+  "pattern": [
+    "GGGGG",
+    "GD DG",
+    "GFBFG",
+    "GDSDG",
+    "OOSOO"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "D": {
+      "item": "minecraft:diamond_block"
+    },
+    "F": {
+      "item": "create:encased_fan"
+    },
+    "B": {
+      "item": "create_network_logistics:gold_mechanical_beacon"
+    },
+    "S": {
+      "item": "create:shaft"
+    },
+    "O": {
+      "item": "minecraft:crying_obsidian"
+    }
+  },
+  "result": {
+    "id": "create_network_logistics:diamond_mechanical_beacon"
+  },
+  "show_notification": false
+}

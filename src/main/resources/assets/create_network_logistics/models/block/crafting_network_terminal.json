@@ -1,0 +1,6 @@
+{
+  "parent": "create_network_logistics:block/network_terminal",
+  "textures": {
+    "screen": "create_network_logistics:block/workstation/screen_crafting"
+  }
+}

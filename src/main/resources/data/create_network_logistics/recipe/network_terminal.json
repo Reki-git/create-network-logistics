@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    " TL",
+    "BDV",
+    "CCF"
+  ],
+  "key": {
+    "T": {
+      "item": "create:transmitter"
+    },
+    "L": {
+      "item": "create:display_link"
+    },
+    "B": {
+      "item": "create:stock_ticker"
+    },
+    "D": {
+      "item": "create:display_board"
+    },
+    "V": {
+      "item": "create:item_vault"
+    },
+    "C": {
+      "item": "create:brass_casing"
+    },
+    "F": {
+      "item": "create:fluid_tank"
+    }
+  },
+  "result": {
+    "id": "create_network_logistics:network_terminal"
+  }
+}

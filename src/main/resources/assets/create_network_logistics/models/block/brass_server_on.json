@@ -1,0 +1,6 @@
+{
+  "parent": "create_network_logistics:block/brass_server",
+  "textures": {
+    "panel": "create_network_logistics:block/server/brass_panel_on"
+  }
+}

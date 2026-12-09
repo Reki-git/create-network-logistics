@@ -1,0 +1,4 @@
+{
+  "parent": "create_network_logistics:block/brass_server",
+  "transform": { "origin": "center", "rotation": { "z": 90 } }
+}

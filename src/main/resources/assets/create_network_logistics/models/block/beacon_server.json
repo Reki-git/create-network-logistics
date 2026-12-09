@@ -1,0 +1,9 @@
+{
+  "parent": "create_network_logistics:block/server_chassis",
+  "textures": {
+    "panel": "create_network_logistics:block/server/beacon_panel",
+    "casing": "create:block/refined_radiance_casing",
+    "port": "create_network_logistics:block/server/beacon_port",
+    "lid": "create:block/refined_radiance_casing"
+  }
+}

@@ -1,0 +1,789 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "#casing",
+    "bearing": "create:block/gearbox",
+    "panel": "create_network_logistics:block/server/beacon_panel",
+    "casing": "create:block/refined_radiance_casing",
+    "port": "create_network_logistics:block/server/beacon_port",
+    "lid": "create:block/refined_radiance_casing",
+    "lamp": "create_network_logistics:block/server/beacon_panel"
+  },
+  "elements": [
+    {
+      "name": "lid",
+      "from": [
+        0,
+        14,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "west": {
+          "texture": "#casing",
+          "cullface": "west"
+        },
+        "east": {
+          "texture": "#casing",
+          "cullface": "east"
+        },
+        "down": {
+          "texture": "#port",
+          "uv": [
+            2,
+            0,
+            14,
+            2
+          ]
+        },
+        "up": {
+          "texture": "#lid",
+          "cullface": "up"
+        },
+        "north": {
+          "texture": "#casing",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#casing",
+          "cullface": "south"
+        }
+      }
+    },
+    {
+      "name": "corner",
+      "from": [
+        0,
+        2,
+        0
+      ],
+      "to": [
+        2,
+        14,
+        2
+      ],
+      "faces": {
+        "west": {
+          "texture": "#casing",
+          "cullface": "west"
+        },
+        "east": {
+          "texture": "#port",
+          "uv": [
+            2,
+            0,
+            14,
+            2
+          ]
+        },
+        "north": {
+          "texture": "#casing",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#port",
+          "uv": [
+            2,
+            0,
+            14,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "name": "corner",
+      "from": [
+        14,
+        2,
+        0
+      ],
+      "to": [
+        16,
+        14,
+        2
+      ],
+      "faces": {
+        "west": {
+          "texture": "#port",
+          "uv": [
+            2,
+            0,
+            14,
+            2
+          ]
+        },
+        "east": {
+          "texture": "#casing",
+          "cullface": "east"
+        },
+        "north": {
+          "texture": "#casing",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#port",
+          "uv": [
+            2,
+            0,
+            14,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "name": "Case",
+      "from": [
+        0,
+        2,
+        2
+      ],
+      "to": [
+        16,
+        14,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#bearing"
+        },
+        "east": {
+          "texture": "#casing",
+          "cullface": "east"
+        },
+        "south": {
+          "texture": "#casing",
+          "cullface": "south"
+        },
+        "west": {
+          "texture": "#casing",
+          "cullface": "west"
+        }
+      }
+    },
+    {
+      "name": "register",
+      "from": [
+        2,
+        10,
+        1
+      ],
+      "to": [
+        14,
+        14,
+        2
+      ],
+      "faces": {
+        "down": {
+          "texture": "#port",
+          "uv": [
+            2,
+            12,
+            14,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "name": "drawer",
+      "from": [
+        3,
+        3,
+        1
+      ],
+      "to": [
+        13,
+        9,
+        2
+      ],
+      "faces": {
+        "west": {
+          "texture": "#port",
+          "uv": [
+            2,
+            0,
+            14,
+            2
+          ]
+        },
+        "east": {
+          "texture": "#port",
+          "uv": [
+            2,
+            0,
+            14,
+            2
+          ]
+        },
+        "down": {
+          "texture": "#port",
+          "uv": [
+            4,
+            14,
+            10,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#port",
+          "uv": [
+            2,
+            0,
+            14,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "name": "base",
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        4,
+        2,
+        16
+      ],
+      "faces": {
+        "west": {
+          "texture": "#casing",
+          "cullface": "west"
+        },
+        "down": {
+          "texture": "#casing",
+          "cullface": "down"
+        },
+        "up": {
+          "texture": "#port",
+          "uv": [
+            2,
+            0,
+            14,
+            2
+          ]
+        },
+        "north": {
+          "texture": "#casing",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#casing",
+          "cullface": "south"
+        }
+      }
+    },
+    {
+      "name": "base",
+      "from": [
+        12,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        2,
+        16
+      ],
+      "faces": {
+        "east": {
+          "texture": "#casing",
+          "cullface": "east"
+        },
+        "down": {
+          "texture": "#casing",
+          "cullface": "down"
+        },
+        "up": {
+          "texture": "#port",
+          "uv": [
+            2,
+            0,
+            14,
+            2
+          ]
+        },
+        "north": {
+          "texture": "#casing",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#casing",
+          "cullface": "south"
+        }
+      }
+    },
+    {
+      "name": "base",
+      "from": [
+        4,
+        0,
+        0
+      ],
+      "to": [
+        12,
+        2,
+        4
+      ],
+      "faces": {
+        "down": {
+          "texture": "#casing",
+          "cullface": "down"
+        },
+        "up": {
+          "texture": "#port",
+          "uv": [
+            2,
+            0,
+            14,
+            2
+          ]
+        },
+        "north": {
+          "texture": "#casing",
+          "cullface": "north"
+        }
+      }
+    },
+    {
+      "name": "base",
+      "from": [
+        4,
+        0,
+        12
+      ],
+      "to": [
+        12,
+        2,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#casing",
+          "cullface": "down"
+        },
+        "up": {
+          "texture": "#port",
+          "uv": [
+            2,
+            0,
+            14,
+            2
+          ]
+        },
+        "south": {
+          "texture": "#casing",
+          "cullface": "south"
+        }
+      }
+    },
+    {
+      "name": "bearing",
+      "from": [
+        4,
+        0,
+        4
+      ],
+      "to": [
+        5,
+        2,
+        12
+      ],
+      "faces": {
+        "east": {
+          "texture": "#port",
+          "uv": [
+            4,
+            14,
+            10,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#bearing",
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "name": "bearing",
+      "from": [
+        11,
+        0,
+        4
+      ],
+      "to": [
+        12,
+        2,
+        12
+      ],
+      "faces": {
+        "west": {
+          "texture": "#port",
+          "uv": [
+            4,
+            14,
+            10,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#bearing",
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "name": "bearing",
+      "from": [
+        5,
+        0,
+        4
+      ],
+      "to": [
+        11,
+        2,
+        5
+      ],
+      "faces": {
+        "down": {
+          "texture": "#bearing",
+          "cullface": "down"
+        },
+        "south": {
+          "texture": "#port",
+          "uv": [
+            4,
+            14,
+            10,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "name": "bearing",
+      "from": [
+        5,
+        0,
+        11
+      ],
+      "to": [
+        11,
+        2,
+        12
+      ],
+      "faces": {
+        "down": {
+          "texture": "#bearing",
+          "cullface": "down"
+        },
+        "north": {
+          "texture": "#port",
+          "uv": [
+            4,
+            14,
+            10,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "name": "recessed bay panel",
+      "from": [
+        2,
+        2,
+        2
+      ],
+      "to": [
+        14,
+        14,
+        3
+      ],
+      "faces": {
+        "north": {
+          "texture": "#panel",
+          "uv": [
+            1,
+            1,
+            2,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "name": "connection lamp bezel",
+      "from": [
+        11,
+        12,
+        1
+      ],
+      "to": [
+        14,
+        14,
+        2
+      ],
+      "faces": {
+        "north": {
+          "texture": "#port",
+          "uv": [
+            9,
+            12,
+            12,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "name": "connection lamp",
+      "from": [
+        12,
+        12,
+        0.875
+      ],
+      "to": [
+        14,
+        14,
+        1
+      ],
+      "faces": {
+        "north": {
+          "texture": "#lamp",
+          "uv": [
+            12,
+            3,
+            13,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "name": "metal bay rim",
+      "from": [
+        2,
+        3,
+        0.75
+      ],
+      "to": [
+        14,
+        6,
+        1.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#port",
+          "uv": [
+            2,
+            12,
+            14,
+            15
+          ]
+        }
+      }
+    },
+    {
+      "name": "empty bay",
+      "from": [
+        3,
+        3.4,
+        0.625
+      ],
+      "to": [
+        13,
+        5.6,
+        0.75
+      ],
+      "faces": {
+        "north": {
+          "texture": "#panel",
+          "uv": [
+            4,
+            13,
+            10,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "name": "metal bay rim",
+      "from": [
+        2,
+        6,
+        0.75
+      ],
+      "to": [
+        14,
+        9,
+        1.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#port",
+          "uv": [
+            2,
+            12,
+            14,
+            15
+          ]
+        }
+      }
+    },
+    {
+      "name": "empty bay",
+      "from": [
+        3,
+        6.4,
+        0.625
+      ],
+      "to": [
+        13,
+        8.6,
+        0.75
+      ],
+      "faces": {
+        "north": {
+          "texture": "#panel",
+          "uv": [
+            4,
+            13,
+            10,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "name": "metal bay rim",
+      "from": [
+        2,
+        9,
+        0.75
+      ],
+      "to": [
+        14,
+        12,
+        1.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#port",
+          "uv": [
+            2,
+            12,
+            14,
+            15
+          ]
+        }
+      }
+    },
+    {
+      "name": "empty bay",
+      "from": [
+        3,
+        9.4,
+        0.625
+      ],
+      "to": [
+        13,
+        11.6,
+        0.75
+      ],
+      "faces": {
+        "north": {
+          "texture": "#panel",
+          "uv": [
+            4,
+            13,
+            10,
+            14
+          ]
+        }
+      }
+    },
+    {
+      "name": "drive plate",
+      "from": [
+        4,
+        3.75,
+        0.4
+      ],
+      "to": [
+        12,
+        5.1,
+        0.625
+      ],
+      "faces": {
+        "north": {
+          "texture": "#panel",
+          "uv": [
+            3,
+            11,
+            11,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "name": "drive plate",
+      "from": [
+        4,
+        6.75,
+        0.4
+      ],
+      "to": [
+        12,
+        8.1,
+        0.625
+      ],
+      "faces": {
+        "north": {
+          "texture": "#panel",
+          "uv": [
+            3,
+            11,
+            11,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "name": "drive plate",
+      "from": [
+        4,
+        9.75,
+        0.4
+      ],
+      "to": [
+        12,
+        11.1,
+        0.625
+      ],
+      "faces": {
+        "north": {
+          "texture": "#panel",
+          "uv": [
+            3,
+            11,
+            11,
+            12
+          ]
+        }
+      }
+    }
+  ]
+}

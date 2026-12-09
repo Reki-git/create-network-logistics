@@ -1,0 +1,7 @@
+{
+  "parent": "create_network_logistics:block/server_storage_bus",
+  "textures": {
+    "hub": "create_network_logistics:block/storage/incomplete_bus_hub",
+    "particle": "#hub"
+  }
+}

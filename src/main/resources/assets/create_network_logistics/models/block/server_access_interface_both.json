@@ -1,0 +1,6 @@
+{
+  "parent": "create_network_logistics:block/server_access_interface",
+  "textures": {
+    "side": "create_network_logistics:block/storage/access_side_both"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "dev.createnetworklogistics.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["PackagerBlockEntityMixin", "DefaultUnpackingHandlerMixin", "FactoryPanelBehaviourMixin"],
+  "client": ["HeldBeaconMapMixin"],
+  "mixinextras": { "minVersion": "0.5.0" },
+  "injectors": { "defaultRequire": 1 }
+}

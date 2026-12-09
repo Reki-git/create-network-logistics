@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "create_network_logistics:dimensional_router",
+    "create_network_logistics:diamond_mechanical_beacon",
+    "create_network_logistics:netherite_mechanical_beacon",
+    "create_network_logistics:dimensional_beacon",
+    "create_network_logistics:overlimit_storage_drive"
+  ]
+}

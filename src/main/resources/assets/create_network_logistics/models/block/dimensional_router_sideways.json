@@ -1,0 +1,4 @@
+{
+  "parent": "create_network_logistics:block/dimensional_router",
+  "transform": { "origin": "center", "rotation": { "z": 90 } }
+}

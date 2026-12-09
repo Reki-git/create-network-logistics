@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "id": "create_network_logistics:andesite_mechanical_beacon"
+    },
+    "title": {
+      "translate": "advancement.create_network_logistics.better_base_station"
+    },
+    "description": {
+      "translate": "advancement.create_network_logistics.better_base_station.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "create_network_logistics:root",
+  "criteria": {
+    "obtain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "create_network_logistics:andesite_mechanical_beacon",
+              "create_network_logistics:copper_mechanical_beacon",
+              "create_network_logistics:iron_mechanical_beacon",
+              "create_network_logistics:brass_mechanical_beacon",
+              "create_network_logistics:gold_mechanical_beacon",
+              "create_network_logistics:diamond_mechanical_beacon",
+              "create_network_logistics:netherite_mechanical_beacon",
+              "create_network_logistics:dimensional_beacon",
+              "create_network_logistics:creative_beacon"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

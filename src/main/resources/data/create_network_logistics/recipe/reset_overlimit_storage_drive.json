@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "create_network_logistics:overlimit_storage_drive" }
+  ],
+  "result": { "id": "create_network_logistics:overlimit_storage_drive", "count": 1 }
+}

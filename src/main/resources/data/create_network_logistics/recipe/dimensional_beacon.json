@@ -1,0 +1,42 @@
+{
+  "type": "create:mechanical_crafting",
+  "accept_mirrored": false,
+  "category": "redstone",
+  "pattern": [
+    "GGGGG",
+    "GCTCG",
+    "GABAG",
+    "GCDCG",
+    "PPSPP"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "C": {
+      "item": "minecraft:crying_obsidian"
+    },
+    "T": {
+      "item": "minecraft:grass_block"
+    },
+    "A": {
+      "item": "minecraft:respawn_anchor"
+    },
+    "B": {
+      "item": "minecraft:beacon"
+    },
+    "D": {
+      "item": "create_network_logistics:diamond_mechanical_beacon"
+    },
+    "P": {
+      "item": "minecraft:purpur_block"
+    },
+    "S": {
+      "item": "create:shaft"
+    }
+  },
+  "result": {
+    "id": "create_network_logistics:dimensional_beacon"
+  },
+  "show_notification": false
+}

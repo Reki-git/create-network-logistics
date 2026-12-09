@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "facing=down": {"model": "create_network_logistics:block/network_ticker"},
+    "facing=south": {"model": "create_network_logistics:block/network_ticker", "x": 90},
+    "facing=west": {"model": "create_network_logistics:block/network_ticker", "x": 90, "y": 90},
+    "facing=north": {"model": "create_network_logistics:block/network_ticker", "x": 90, "y": 180},
+    "facing=east": {"model": "create_network_logistics:block/network_ticker", "x": 90, "y": 270},
+    "facing=up": {"model": "create_network_logistics:block/network_ticker", "x": 180}
+  }
+}
